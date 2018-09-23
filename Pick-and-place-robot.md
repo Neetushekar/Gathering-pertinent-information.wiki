@@ -15,6 +15,8 @@
 1.     www.ipfonline.com>news>detailnews
 1.     http://www.engineersgarage.com>cell-
 1.     www.skyfilabs.com/project-ideas/pick-and-place-robot-vehicle
+## Existing solution
+### MPL1602[MOTOMAN ROBOT]:
 
 
 
